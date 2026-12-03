@@ -1,0 +1,173 @@
+2026/11/23
+
+DNS: Domain Name Server( turns the name into an IP address).
+DNS (Domain Name System) is a hierarchical, distributed directory system that translates human-readable domain names (like example.com) into machine-readable IP addresses (like 192.0.2.44).It acts like the internet's phone book so you do not have to memorize numeric addresses
+
+http: no security
+https: security
+
+- SSL certificate --> let's encrypt certbot
+
+Validation should never be kept in client side, but in server side.
+
+TLD= Top Level Domain  like .com, .np
+
+TLS: is a protocol which makes private.(like HTTPS which is secure)
+
+TLS vs TCP
+
+
+2026/11/24
+
+HTTP Status Codes:
+
+200  OK
+201  Created like (booked..)
+204 No Content Like (Deleted)
+
+3xx  specially while redirect
+
+400  bad request(unwanted requests)
+403  not allowed(unauthorized)
+404  not found
+429  too many requests
+
+502  bad gateway(illegal access,...)
+
+* Cookies vs session:
+Cookies lies in the browser. It is used when no important tasks are done.
+Session lies in the server. Important data are kept in sessions.
+
+
+Server
+CDN: Content Delivery Network (provides data from the nearest server among all servers where our data is kept.)
+
+DDOS Attack
+
+2026/11/25
+
+Multi page app: good for SEO
+Single page app: good for performance
+
+2026/11/26
+
+Ctrl + Enter: Next line
+<tag Ctrl + Space>: Available properties
+Ctrl + Tab: Shows all the files of the folder in VS Code.
+alt: shows the written text if image is not loaded in the website.
+target: 'self' opens the next page in the same one whereas 'blank' opens in new page
+meta tag: used for SEO and platform ma thyakka attaune.
+Ctrl + /: comment
+<ol type>: 'type' attribute le chai list ma a. rakhne ki 1. rakhne vanxa
+<dl>, <dt> and <dd> are used for same listing but with no specific bullets, dl gives title and dt gives the data.
+
+
+In media, there are 3 tags: video, audio and iframe:
+<iframe>: takes others sources and paste in our website.
+//// To put youtube video through iframe in our website, click on share button of the video and embed, copy all and paste in our code.
+
+Absolute URL means full URL.
+Relative URL means the present URL.
+
+Semantic HTML: 
+Using good partition of our website by using tags like <header>, <nav>, <section>, <footer>, etc.
+
+## To check how much our website has good accessibility:
+
+Inspect--> Lighthouse--> Tick accessibility--> Analayze
+
+## Important things to remember
+- <main>: Only one main element should normally be used per page.
+- <section>: Use it to group related content, generally with a heading.
+- <article>: Use it when the content can stand independently.
+- <footer>: Can be used for the entire webpage or an individual section.
+- <div>: Still useful when you need a container for styling and there is no more meaningful semantic element.
+
+
+2026/11/30
+
+* obscure: for passwords in form
+
+<label for="gender">Choose your gender:</label>
+  <input type="radio" name="gender" value="male"> Male
+  <input type="radio" name="gender" value="female"> Female
+  <input type="radio" name="gender" value="others"> Others
+
+//Here, the label for="" and input name="" should be same if they need to be binded with each other
+//Due to this, only one can be chosen between male, female and others.
+
+* select tag is used for dropdown.
+
+<label for="">Select your country:</label>
+  <select name="" id="">
+    <option value="nepal">Nepal</option>      //Yo value ma j rakhyo, server ma tei dekhauxa eg: nepal is shown instead of Nepal in the database/server.
+    <option value="japan">Japan</option>
+    <option value="colombia">Colombia</option>
+    <option value="portugal">Portugal</option>
+  </select>
+
+## get: form ma bhareko data URL mai pathauxa
+## post: 
+
+<form action=""> ----> this action attribute decides form ma bhareko data kata pathauey bhanera, kun location ma
+
+
+## table tags:
+<caption>: Title of the table
+<thead>: 
+<tbody>
+<tr>
+<th>
+<td>
+colspan
+rowspan
+
+
+2026/12/01
+
+<link rel="canonical" href="here main domain is kept which shows that the main domain is the main one like www........">  //canonical helps in no duplication of the site and helps in indexing. Hamrai site sanga bind hoss vanera rakhxa. Also, helps in ranking in SEO.
+
+* Open Graph(og): while sharing our website link, the shared images and description is also shown when link is shared. This is due to use of og.
+
+## CSS use garne methods/types:
+1. Inline: CSS is written as attribute in the tag.
+2. Internal: written inside same file, inside <head> part.
+   Also,   tag ko class="" attribute ma same rakhnu vaneko they are same i.e. they can be styled at a same time.
+   e.g: <h1 class="">
+    wheras id attribute makes them different from each other as id makes it unique.
+
+Class selecter: dot(.) is used.
+Id selector: hashtag (#) is used.
+
+3. External: CSS is witten in different css file.
+
+** webkit
+
+*pseudo class: Used by symbol(:). It is used for single element.
+eg: 
+h1:hover {
+color: red;
+}
+
+## :nth-child(even)  ---->Selects 2nd, 4th, 6th rows
+   :nth-child(odd)  ---->Selects 1st, 3rd, 5th rows
+   :nth-child(3) --->Selects only the 3rd row
+
+2026/12/02
+
+##  padding: 20px 2px 4px 10px;  //top, right, bottom, left
+##  border: 5px solid red;  //border-size, border-style, color
+
+#Note:
+*{
+box-sizing: border-box;        //this whole means--> asteric* means whole website, box-sizing: border-box means it makes platform independent
+}
+
+
+# display="flex" // this attribute brings the things in columns to a single row.
+And, flex is used in parent tag but it changes the child tag's contents.
+Also, gap: 10px; can be used for equal gap between the contents.
+
+Remember:
+- flex-direction: row; → Horizontal arrangement.
+- flex-direction: column; → Vertical arrangement.

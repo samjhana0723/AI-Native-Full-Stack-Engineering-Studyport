@@ -1,0 +1,79 @@
+<!doctype html>
+<!-- PRACTICE — P1.03 Forms and validation
+     ★   Build a StudyPort course enquiry form: full name, email, phone, course (select), message (textarea).
+         Every control gets a visible, linked label. Use the right input types.
+     ★★  Add a fieldset of radio buttons for the shift (morning / day / evening) and checkboxes for interests
+         (Frontend, Backend, AI).
+     ★★★ Validation: phone pattern (10 digits, starts 97/98), message 20–300 characters, a required consent checkbox.
+         Try to break each rule and screenshot the browser's message. -->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Course enquiry | StudyPort Academy</title>
+</head>
+<body>
+<main>
+  <h1>Ask about a course</h1>
+  <form action="03-course-enquiry-form.html" method="get">
+    <label for="fullname">Full Name:</label><br>
+    <input   type="text" id="fullname" name="fullname" placeholder="Enter your full name" required><br><br>
+
+    <label for="email">Email:</label><br>
+    <input type="email" id="email" name="email" placeholder="Enter valid email address" required><br><br>
+
+    <label for="phone">Phone No.:</label><br>
+    <input type="tel" id="phone" name="phone" placeholder="Enter 10 digits" 
+    pattern="(97|98)[0-9]{8}"
+    title="Enter a 10-digit phone number starting with 97 or 98" required><br><br>
+
+    <label for="course">Select Course</label><br>
+    <select name="course" id="course">
+      <option value="">Select a Course</option>
+      <option value="frontend">Frontend Development</option>
+      <option value="backend">Backend Development</option>
+      <option value="fullstack">Full-stack Development</option>
+      <option value="ai">Artificial Intelligence</option>
+      <option value="ml">Machine Language</option>
+    </select><br><br>
+
+    <fieldset>
+      <legend>Select Your Preferred Shift:</legend>
+
+      <input type="radio" id="morning" name="shift" value="morning" required>
+      <label for="morning">Morning</label>
+
+      <input type="radio" id="day" name="shift" value="day">
+      <label for="day">Day</label>
+
+      <input type="radio" id="evening" name="shift" value="evening">
+      <label for="evening">Evening</label>
+    </fieldset><br><br>
+ 
+    <fieldset>
+      <legend>Your Interests:</legend>
+
+      <input type="checkbox" id="frontend" name="interests"value="Frontend">
+      <label for="frontend">Frontend</label>
+
+      <input type="checkbox" id="backend" name="interests"value="Backend">
+      <label for="backend">Backend</label>
+
+      <input type="checkbox" id="ai" name="interests"value="AI">
+      <label for="ai">AI</label>
+    </fieldset>
+    <br>
+
+    <div>
+      <label for="message">Your Message:</label><br>
+      <textarea id="message" name="message" rows="5" cols="40" minlength="20" maxlength="300" placeholder="Write your enquiry (20–300 characters)"
+        required></textarea>
+    </div><br>
+  
+    <!-- your form controls here -->
+
+    <button type="submit">Send enquiry</button>
+  </form>
+</main>
+</body>
+</html>

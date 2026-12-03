@@ -1,0 +1,32 @@
+/* PRACTICE — P1.07 Selectors
+   ★   Make every h2 dark blue and every .price green (classes/type selectors).
+   ★★  Zebra-stripe the .menu items. Give links a different colour on :hover AND :focus-visible.
+   ★★★ Using ONLY selectors (no new classes in the HTML), make the LAST menu item bold. */
+
+.header2 {
+   color: darkblue;
+}
+
+.price{
+   color: green;
+}
+
+li:nth-child(odd) {
+   color: black;
+}
+
+li:nth-child(even) {
+   color: gray;
+}
+
+.link:hover{
+   color: lightseagreen;
+}
+
+.link:focus{
+   color: red;
+}
+
+#paneer{
+   font-weight:bold;
+}
