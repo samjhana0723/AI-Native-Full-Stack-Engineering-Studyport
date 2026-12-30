@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Number Guessing game</title>
+</head>
+<body>
+  <script>
+//     Number Guessing Game: Set a secret number in your program. Ask the user to guess the number repeatedly using a "while" or "do-while" loop. Display appropriate messages:
+    
+//     - If the guess is greater than the secret number, display "Too High".
+//     - If the guess is smaller than the secret number, display "Too Low".
+//     - If the guess is correct, display "Congratulations! You guessed it."
+
+let secretNumber = 28;
+let guess = Number(prompt("Guess a number between 1 and 100: "));
+
+  while(guess !== secretNumber){
+
+    if(guess > secretNumber){
+      alert("Too High!");
+    }
+    else{
+      alert("Too Low!");
+    }
+
+    guess = Number(prompt("Guess again: "));
+  }
+
+  alert("Congratulations! You guessed it.");
+  console.log("Congratulations! You guessed it.");
+
+  </script>
+</body>
+</html>
