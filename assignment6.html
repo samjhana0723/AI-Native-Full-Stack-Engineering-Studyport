@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Reverse</title>
+</head>
+<body>
+  <script>
+    // Reverse a Number: Input a number and reverse its digits using a "while" loop. Example: Input: 12345, Output: 54321.
+    let num = Number(prompt("Enter a number: "));
+    let reverse = 0;
+    while(num>0){
+      let rem = num%10;
+      reverse = reverse * 10 + rem;
+      num = Math.floor(num/10);  //Math.floor removes the decimal part like: 123.5 is converted into 123
+    }
+    console.log("The reverse number is: "+ reverse);
+
+    
+  </script>
+</body>
+</html>

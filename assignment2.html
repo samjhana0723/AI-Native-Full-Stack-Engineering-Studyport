@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Largest</title>
+</head>
+<body>
+  
+<script>
+  // Largest Among Three Numbers: Input three numbers and find the largest number using conditional statements.
+  let num1 = Number(prompt("Enter 1st number: "));
+  let num2 = Number(prompt("Enter 2nd number: "));
+  let num3 = Number(prompt("Enter 3rd number: "));
+
+  if(num1>=num2 && num1>=num3){
+    console.log(num1 + " is the largest.");
+  }
+  else if(num2>=num1 && num2>=num3){
+    console.log(num2 + " is the largest.");
+  }
+  else{
+    console.log(num3 + " is the largest.");
+  }
+</script>
+
+</body>
+</html>
